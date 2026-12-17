@@ -6,7 +6,7 @@ export const COMPANY = {
   legalName: "KNO Veterinary Care Network Private Limited",
   tradingName: "KNO",
   registeredOffice: [
-    "WeWork Oberoi Commerz II, Oberoi Garden City",
+    "Oberoi Garden City",
     "Goregaon East, Mumbai - 400063",
     "Maharashtra, India",
   ],
@@ -19,7 +19,7 @@ export const CONTACT_HERO = {
   title: "How can we help?",
   lead: "Whether you have a question about your membership, your pet's health records, an order or KNO, we're here to help.",
   availability:
-    "Member support is available Monday – Friday, 9:00 AM to 9:00 PM IST.",
+    "Member support is available Monday to Friday, 9:00 AM to 9:00 PM IST.",
   searchPlaceholder:
     "Search KNO Help (e.g. memberships, consultations, prescriptions...)",
   image: "/images/contact-banner.png",
@@ -37,14 +37,14 @@ export interface HeroAction {
 export const CONTACT_HERO_ACTIONS: readonly HeroAction[] = [
   {
     id: "track",
-    title: "Track My Order",
+    title: "Track my order",
     sub: "Get real-time update",
     icon: "/icons/calendar-clock.svg",
     href: "#",
   },
   {
     id: "membership",
-    title: "Manage Membership",
+    title: "Manage membership",
     sub: "Billing, plan & more",
     icon: "/icons/id_card.svg",
     href: "/#pricing",
@@ -158,8 +158,8 @@ export const CONTACT_CHANNELS: readonly ContactChannel[] = [
     label: "Privacy & Data Requests",
     description:
       "Access, correct or erase your data, or raise a concern about how it is handled.",
-    email: "privacy@kno.vet",
-    responseTime: "Acknowledged within 72 hours",
+    email: "support@kno.vet",
+    responseTime: "Acknowledged within 24 hours",
   },
 ] as const;
 
@@ -185,9 +185,9 @@ export const CONTACT_FAQ = {
 /** Required under the Consumer Protection (E-Commerce) Rules, 2020. */
 export const GRIEVANCE = {
   designation: "Grievance Officer",
-  email: "grievance@kno.vet",
-  acknowledgement: "48 hours",
-  resolution: "30 days",
+  email: "support@kno.vet",
+  acknowledgement: "24 hours",
+  resolution: "15 days",
 } as const;
 
 export const CONTACT_SUBJECTS = [
